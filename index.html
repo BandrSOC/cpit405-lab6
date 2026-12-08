@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPIT-405 Lab 6 | Like or dislike</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Lab 6</h1>
+    <h2>Like or dislike</h2>
+    <div class="votes" role="group" aria-label="Cast your vote">
+      <button type="button" data-vote="like" aria-pressed="false">
+        <span aria-hidden="true">👍</span><span id="likes">0</span><small>Like</small>
+      </button>
+      <button type="button" data-vote="dislike" aria-pressed="false">
+        <span aria-hidden="true">👎</span><span id="dislikes">0</span><small>Dislike</small>
+      </button>
+    </div>
+    <h2 class="comments-title"><label for="comment">Comments</label></h2>
+    <form id="comment-form">
+      <textarea id="comment" rows="5" maxlength="240" required placeholder="Write a comment..." aria-describedby="instructions"></textarea>
+      <p id="instructions">You can leave one vote and one comment in this browser. Clear both to start again.</p>
+      <div class="actions">
+        <button id="submit" type="submit">Submit</button>
+        <button id="clear" type="button">Clear both</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="comments" aria-label="Saved comments"></ul>
+  </main>
+</body>
+</html>

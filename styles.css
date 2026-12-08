@@ -1,0 +1,31 @@
+:root { color-scheme: light; color: #262421; background: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 Georgia, "Times New Roman", serif; }
+main { width: min(46rem, calc(100% - 2rem)); margin: 2rem auto; text-align: center; }
+h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 3.5rem); line-height: 1.15; }
+h2 { margin: 1.2rem 0; font-size: clamp(1.7rem, 4vw, 2.2rem); }
+button, textarea, #instructions, #status, #comments { font-family: "Segoe UI", Arial, sans-serif; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+button:focus-visible, textarea:focus-visible { outline: 3px solid #296baf; outline-offset: 3px; }
+.votes, .actions { display: flex; justify-content: center; gap: .85rem; }
+.votes button {
+  display: grid; grid-template-columns: auto auto; justify-content: center;
+  align-items: center; gap: 0 .3rem; padding: .6rem 1.2rem; min-width: min(9rem, 42%);
+  border: 1px solid #bdbcc2; border-radius: 6px; color: #232326;
+  background: #ecebf0; font-size: clamp(1.8rem, 5vw, 2.75rem); line-height: 1.2;
+}
+.votes small { grid-column: span 2; font-size: .85rem; font-weight: 600; }
+.votes button:not(:disabled):hover { background: #dedde4; }
+.votes button[aria-pressed="true"] { border: 2px solid #3f574b; background: #e4eee8; }
+.votes button:disabled[aria-pressed="false"] { opacity: .65; }
+.comments-title { font-size: 1.55rem; margin: 1.65rem 0 .75rem; }
+textarea { display: block; width: 100%; min-height: 9rem; padding: .9rem; border: 1px solid #bdbcc2; border-radius: 5px; resize: vertical; font-size: 1rem; }
+textarea:disabled { background: #f5f5f5; }
+#instructions, #status { font-size: .9rem; color: #505052; }
+#instructions { margin: .55rem 0 1rem; }
+.actions button { padding: .65rem 1.25rem; border-radius: 5px; border: 1px solid #454545; background: #454545; color: white; font-size: 1rem; }
+.actions button:disabled { opacity: .55; }
+#status:empty, #comments:empty { display: none; }
+#comments { margin: 1rem 0; list-style: none; padding: 0; text-align: start; }
+#comments li { white-space: pre-wrap; overflow-wrap: anywhere; border-inline-start: 3px solid #8ba297; background: #f3f6f4; padding: .8rem 1rem; }
